@@ -66,16 +66,6 @@ npm run dev
 * **Database:** MongoDB
 * **Authentication:** JWT-based
 * **Other:** RESTful APIs, Responsive Design
-
-## Project Structure
-
-```
-POS-and-Inventory-Management-System-public/
-│
-├── client/          # React frontend
-└── server/           # Node.js + Express backend
-```
-
 ## Contributing
 
 Contributions are welcome! Please fork the repository and submit a pull request.
